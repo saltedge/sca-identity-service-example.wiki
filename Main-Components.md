@@ -99,9 +99,9 @@ Authentication Service is the first point of contact when accessing Service Prov
 - Redirect the result of successful payment execution to the Web or Mobile app.
 
 #### How to...?
-- [Create deep link]()
-- [Create QR code]()
-- [Create configuration file]()
+- [Create deep link](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F#create-deep-link)
+- [Create QR code](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F#create-qr-code)
+- [Create configuration file](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F#create-configuration-file)
 ___
 
 ## Identity Service
@@ -138,7 +138,7 @@ There is a little effort from Service Provider in order to implement and extensi
 - Return successful results to Authentication Service to send result of verified ‘authorization’, and to Core banking to send result of SCA.
 
 #### How to...?
-- [Create 'authorization']()
+- [Create 'authorization'](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F#create-authorization)
 ___
 
 ## Core banking
@@ -163,6 +163,6 @@ Core banking does not participate in enrollment flow.
 - Execute action/payment.
 
 #### How to...?
-- [Generate authorization code]()
-- [Generate ‘title’ and ‘description’]() 
+- [Generate authorization code](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F#create-authorization)
+- [Generate ‘title’ and ‘description’](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F#generate-title-and-description) 
 ___
