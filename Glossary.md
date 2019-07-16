@@ -1,18 +1,18 @@
-**‘[Salt Edge Authenticator app](/main-components#salt-edge-authenticator-app)’** (or **‘Authenticator app’**)- user-facing application for interaction with end-user. Mobile application is available on iOS and Android platforms.
+**‘[Salt Edge Authenticator app](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#salt-edge-authenticator-app)’** (or **‘Authenticator app’**)- user-facing application for interaction with end-user. Mobile application is available on iOS and Android platforms.
 
 **‘Service Provider’** - is a computing system that provides some type of service to end-users and/or organizations. In our case by Service Provider is meant system of the Bank or other financial institution (Account Service Payment Service Provider (ASPSP)).
 
-**‘[Core Banking](main-components#core-banking)’** - main part of Service Provider system that processes and stores transactions.
+**‘[Core Banking](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#core-banking)’** - main part of Service Provider system that processes and stores transactions.
 
-**‘[Authentication Service](main-components#authentication-service)’** - part of Service Provider system that accepts and redirects incoming and outgoing requests.
+**‘[Authentication Service](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#authentication-service)’** - part of Service Provider system that accepts and redirects incoming and outgoing requests.
 
-**‘[Identity Service](main-components#identity-service)’** - part of Service Provider system that processes and stores customer identities, roles, credentials, and realizes Strong Authentication process.
+**‘[Identity Service](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#identity-service)’** - part of Service Provider system that processes and stores customer identities, roles, credentials, and realizes Strong Authentication process.
 
-**‘[Push Service](main-components#push-service)’** - service for sending notifications about pending authorizations to the Authenticator app.
+**‘[Push Service](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#push-service)’** - service for sending notifications about pending authorizations to the Authenticator app.
 
-**'Third Party Provider (TPP)'** - is an authorised online service provider that has been introduced as part of Open Banking/PSD2. They exist outside of your relationship with the bank (ASPSP), but may be involved in the online transactions bank carries out.
+**'Third Party Provider (TPP)'** - is an authorized online service provider that has been introduced as part of Open Banking/PSD2. They exist outside of your relationship with the bank (ASPSP), but may be involved in the online transactions bank carries out.
 
-**‘Strong Customer Authentication’** - authentication based on the use of two or more elements categorised as knowledge (something only the user knows), possession (something only the user possesses) and inherence (something the user is) that are independent, in that the breach of one does not compromise the reliability of the others,  and is designed in such a way as to protect the confidentiality of the authentication  data.
+**‘Strong Customer Authentication’** - authentication based on the use of two or more elements categorized as knowledge (something only the user knows), possession (something only the user possesses) and inherence (something the user is) that are independent, in that the breach of one does not compromise the reliability of the others,  and is designed in such a way as to protect the confidentiality of the authentication  data.
 
 **‘Dynamic Linking’** - process of linking authentication code to the specific payment amount and the specific payee of the transaction.
 
