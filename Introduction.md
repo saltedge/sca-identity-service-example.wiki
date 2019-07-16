@@ -1,0 +1,11 @@
+##### [Salt Edge Authenticator app](/main-components#salt-edge-authenticator-app) aims to fulfill the requirements imposed by Second Payment Service Directive (PSD2) within European Union in regard to [Strong Customer Authentication (SCA)](https://en.wikipedia.org/wiki/Strong_customer_authentication).
+
+SCA requirements demand that all the customer actions done via any remote channel (mobile/web banking, TPP app, etc.) are accompanied with *strong authentication*. 
+
+**Strong Customer Authentication means that 2 out of 3 unique elements** categorized as **Knowledge**, **Possession**, and **Inherence** have to comply during process of SCA. In other words, SCA, for example, has to include a combination of 2 elements - a smartphone (possession), password/PIN (knowledge) and/or fingerprint (inherence). In case of breach of one element, others will not allow a fraudulent action to be processed.
+
+Salt Edge Authenticator combines all three elements in the application. Personal device (smartphone or tablet) is the possession element, storing Private Key for decryption of the incoming message and creation of the signature, and to open the app customer will require other two elements - either fingerprint/Face ID or PIN (password). With a combination of these, Salt Edge believes that Authenticator app is the most secure SCA solution on the market. Customers are protected from any security breach and get great user experience.
+
+The Salt Edge SCA solution presumes several components to participate in the SCA flow: Authentication Service, Identity Service, Push Service, and Authenticator app. The minimal implementation requirement imposes implementation of auxiliary to Identity Service component. Salt Edge provides in current repository the [example of the Identity Service add-on](https://github.com/saltedge/sca-identity-service-example), so it’s incredibly easy to implement it inside Service Provider infrastructure.
+
+##### The purpose of the WIKI is to introduce and to acquaint the reader with the process of **Enrollment** and **Strong Customer Authentication** in regard to Salt Edge SCA solution. Additionally, WIKI will define areas of responsibility, workload and preparation for the Live product launch.
