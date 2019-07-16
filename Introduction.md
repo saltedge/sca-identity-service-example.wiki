@@ -1,4 +1,4 @@
-##### [Salt Edge Authenticator app](/main-components#salt-edge-authenticator-app) aims to fulfill the requirements imposed by Second Payment Service Directive (PSD2) within European Union in regard to [Strong Customer Authentication (SCA)](https://en.wikipedia.org/wiki/Strong_customer_authentication).
+##### [Salt Edge Authenticator app](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#salt-edge-authenticator-app) aims to fulfill the requirements imposed by Second Payment Service Directive (PSD2) within European Union in regard to [Strong Customer Authentication (SCA)](https://en.wikipedia.org/wiki/Strong_customer_authentication).
 
 SCA requirements demand that all the customer actions done via any remote channel (mobile/web banking, TPP app, etc.) are accompanied with *strong authentication*. 
 
