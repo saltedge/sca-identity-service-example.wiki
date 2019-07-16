@@ -1,0 +1,80 @@
+#### ...create Deep Link
+
+Deep Link is structured as following:
+
+```url
+authenticator://saltedge.com/connect?configuration=https://www.example.com/configuration
+```
+
+`https://www.example.com/configuration` is the link to the configuration data, which has to be replaced by the own specific link. First part is untouchable schema.
+
+Creation of a Deep Link is related to the [Authentication Service](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#authentication-service)
+___
+
+#### ...create QR code
+
+In QR code is encoded the link to the configuration data. For the purpose that any Customer will be able to scan either with Authenticator app or any other side QR code scanning app, the QR code has actually the above mentioned Deep Link encoded inside. In both cases, Customer directly accesses enrollment process.
+
+Creation of a QR code is related to the [Authentication Service](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#authentication-service)
+___
+
+#### ...create configuration file
+
+The following data (as simple JSON) is required to be provided from public resource (e.g. stored in configuration file):
+- `connect_url`, ***required*** - Authentication Service connect URL;
+- `code`, ***required*** - Service Provider code;
+- `name`, ***required*** - Service Provider name;
+- `logo_url`, ***optional*** - url to Service Provider logo image;
+- `version`, ***required*** - Identity Service API version.
+
+As a result, example of the configuration file looks as following:
+
+```json
+{
+  "connect_url": "https://connect.example.com",
+  "code": "example_bank",
+  "name": "Example Bank",
+  "logo_url": "example_bank_logo.png",
+  "version": "1"
+}
+```
+
+Creation of a Configuration file is related to the [Authentication Service](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#authentication-service)
+
+___
+
+#### ...create ‘authorization’
+
+Identity Service is required to create and store until confirmed an ‘authorization’ with data from received from Core banking request, which is ‘authorization_code’, ‘title’, ‘description’, and ‘user_id’. 
+
+As a result, ‘authorization’ looks as following:
+
+```json
+{
+  "id": "444",
+  "connection_id": "333",
+  "title": "Create payment",
+  "description": "Create payment 111.0 EUR for ...",
+  "authorization_code": "123456789",
+  "created_at": "2019-01-01T08:00:00Z",
+  "expires_at": "2019-01-01T08:05:00Z"
+}
+```
+
+After what the ‘authorization’ is created, Identity Service sends request to Authentication Service to send notification (through Push Service) about new authorization to the related connection.
+
+Creation of an Authorization is related to the [Identity Service](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#identity-service)
+
+___
+
+#### ...generate ‘title’ and ‘description’
+
+Service Provider is required to generate a convenient message which customer will see in Authenticator app when deciding whether to confirm or deny the action.
+- Such message contains ‘title’ and ‘description’.
+- Any HTML style can be applied for this message.
+- For the payment initiation process, customer must be informed at least with ‘payee’ details and ‘amount’, as stated by requirements of dynamic linking.
+- Message should contain transparent data, taking into consideration exchange rates, fees, or other details, if applicable.
+
+Generation of Title and Description is related to the [Core banking](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#core-banking)
+
+___
