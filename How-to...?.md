@@ -25,6 +25,7 @@ The following data (as simple JSON) is required to be provided from public resou
 - `code`, ***required*** - Service Provider code;
 - `name`, ***required*** - Service Provider name;
 - `logo_url`, ***optional*** - url to Service Provider logo image;
+- `support_email`, ***required*** - email address of Service Provider Customer Support
 - `version`, ***required*** - Identity Service API version.
 
 As a result, example of the configuration file looks as following:
@@ -35,6 +36,7 @@ As a result, example of the configuration file looks as following:
   "code": "example_bank",
   "name": "Example Bank",
   "logo_url": "example_bank_logo.png",
+  "support_email": "support@example.com",
   "version": "1"
 }
 ```
