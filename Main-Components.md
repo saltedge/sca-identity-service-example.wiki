@@ -25,14 +25,14 @@ Decoupled implementation implies that Service Provider is directly asking custom
 
 **Create and enrich ‘connection’ (enrollment flow)**
 - Scan and read QR code, or open from Deep Link. Start enrollment process (on backend side) after QR code is scanned or Deep Link is accessed.
-- Get service configuration.
-- Create and store a pair of RSA keys (‘private_key’ and ‘public_key’).
-- Create and store ‘connection’.
-- Send request to create ‘connection’ to Authentication Service, providing ‘push_token’, ‘public_key’ and ‘return_url’.
-- Get in response from Authentication Service the ‘redirect_url’.
-- Open ‘redirect_url’ in WebView, appealing to the Authentication Service.
-- Catch web redirect to `return_url` and extract the ‘access_token’.
-- Add ‘access_token’ to the ‘connection’ model.
+- [Get Service Provider configuration](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#get-service-provider-configuration).
+- Create and store a pair of RSA keys (‘private_key’ and ‘public_key’) in trusted storage.
+- Create and store ‘connection’ model with reference to RSA keys.
+- [Send request to create ‘connection’ to Identity Service](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#connect-to-service-provider), providing ‘push_token’, ‘public_key’ and ‘return_url’.
+- Get in response from Authentication Service the Redirect URL ([in API documentation](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#connect-to-service-provider): `connect_url`).
+- Open the Redirect URL in WebView, appealing to the Authentication Service.
+- [Catch web redirect to `return_url` and extract the ‘access_token’](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#obtain-access-token).
+- Add ‘access_token’ to the ‘connection’ model and save it persistent storage.
 
 **Process ‘authorization’ (strong authentication flow)**
 - Receive push notifications via FCM/APNS, which contain ‘authorization_id’, ‘connection_id’.
