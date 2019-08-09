@@ -98,6 +98,8 @@ Authentication Service is the first point of contact when accessing Service Prov
 - Receive result of payment execution confirmation from Core banking.
 - Redirect the result of successful payment execution to the Web or Mobile app.
 
+**Catch ConnectionNotFound error and invalidate related stored connection model**
+
 #### How to...?
 - [Create deep link](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F#create-deep-link)
 - [Create QR code](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F#create-qr-code)
