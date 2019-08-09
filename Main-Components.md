@@ -28,10 +28,10 @@ Decoupled implementation implies that Service Provider is directly asking custom
 - [Get Service Provider configuration](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#get-service-provider-configuration).
 - Create and store a pair of RSA keys (‘private_key’ and ‘public_key’) in trusted storage.
 - Create and store ‘connection’ model with reference to RSA keys.
-- [Send request to create ‘connection’ to Identity Service](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#connect-to-service-provider), providing ‘push_token’, ‘public_key’ and ‘return_url’.
+- [Send request to create ‘connection’ to Identity Service](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#connect-to-service-provider), providing ‘push_token’, ‘public_key’ and ‘app_return_url’(in API documentation: `return_url`).
 - Get in response from Authentication Service the Redirect URL ([in API documentation](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#connect-to-service-provider): `connect_url`).
 - Open the Redirect URL in WebView, appealing to the Authentication Service.
-- [Catch web redirect to `return_url` and extract the ‘access_token’](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#obtain-access-token).
+- [Catch web redirect to `app_return_url`(in API documentation: `return_url`) and extract the ‘access_token’](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#obtain-access-token).
 - Add ‘access_token’ to the ‘connection’ model and save it persistent storage.
 
 **Process ‘authorization’ (strong authentication flow)**
@@ -78,12 +78,12 @@ Authentication Service is the first point of contact when accessing Service Prov
 **Authenticate customer and redirect enrollment data (enrollment flow)**
 - Show QR code and Deep Link which contains ‘configuration_url’ for Customer to get configurations and start enrollment process;
 - Receive requests from Authenticator app to get configurations via ‘configuration_url’ and respond with ‘connect_url’ and configurations;
-- Redirect request to create new ‘connection’ to Identity Service, providing 'push_token', 'public_key' and 'app_return_url' .
-- Redirect response from Identity Service to Authenticator app, providing ‘redirect_url’ and ‘session_token’ for Authenticator app to access specific “Sign In” page.
+- Redirect request to create new ‘connection’ to Identity Service, providing 'push_token', 'public_key' and 'app_return_url'(in API documentation: `return_url`) .
+- Redirect response from Identity Service to Authenticator app, providing ‘redirect_url’(in API documentation: `connect_url`) and ‘session_token’ for Authenticator app to access specific “Sign In” page.
 - Display “Sign in” web page of the Service Provider, assuming it’s located on Authentication Service.
 - Get from customer credentials or process any alternative method for authentication (depends on the methods used by Service Provider), as well as Second Factor Authentication (2FA), in case it is applicable.
 - Redirect credentials to Identity Service for verification, providing also ‘session_token’.
-- Redirect request from Identity Service to provide ‘access_token’ to the Authenticator app, by means of received from Identity Service ‘app_return_url’.
+- Redirect request from Identity Service to provide ‘access_token’ to the Authenticator app, by means of received from Identity Service ‘app_return_url’(in API documentation: `return_url`).
 
 **Redirect action initiation requests and data (strong authentication flow)**
 - Redirect incoming action initiation request from Web or Mobile app to Core banking for analysis. Most common action is payment order, where it is necessary to send in payment initiation request the payment order data (‘payee’ details and ‘amount’) to the Core banking.
@@ -119,12 +119,12 @@ There is a little effort from Service Provider in order to implement and extensi
 #### Responsibilities
 
 **Create and enrich ‘connection’ (enrollment)**
-- Receive incoming request from Authenticator app to create new ’connection’, which contains ‘push_token’, ‘public_key’ and ‘return_url’.
-- Create and store ‘connection’, which contains ‘public_key’, ‘app_return_url’ and ‘push_token’.
+- Receive incoming request from Authenticator app to create new ’connection’, which contains ‘push_token’, ‘public_key’ and ‘app_return_url’(in API documentation: `return_url`).
+- Create and store ‘connection’, which contains ‘public_key’, ‘app_return_url’(in API documentation: `return_url`) and ‘push_token’.
 - Return successful result of ‘connection’ creation to Authentication Service.
 - Receive customer credentials from Authentication Service.
 - Verify credentials,  create 'access_token'  for 'connection' for customer.
-- Return 'app_return_url' and 'access_token' to Authentication Service.
+- Return 'app_return_url'(in API documentation: `return_url`) and 'access_token' to Authentication Service.
 
 **Process Strong Customer Authentication (strong authentication flow)**
 - Receive request to initiate strong authentication from Core banking, with provided 'authorization_code', 'title' and 'description'.
