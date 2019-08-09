@@ -42,6 +42,8 @@ Decoupled implementation implies that Service Provider is directly asking custom
 - Decrypt ‘authorization’ with connection ‘private_key’. ‘Authorization’ contains ‘authorization_code’, ‘title’ and ‘description’.
 - Create ‘confirmation_request’, which contains ‘authorization_code’ and ‘confirm:true’ parameter. Sign the ‘confirmation_request’ with connection ‘private_key’.
 - Send ‘confirmation_request’ to Authentication Service to confirm ‘authorization’.
+
+**Catch ConnectionNotFound error and invalidate related stored connection model**  
 ___
 
 ## Push Service
@@ -97,8 +99,6 @@ Authentication Service is the first point of contact when accessing Service Prov
 - Redirect the result of ‘authorization’ confirmation to the Authenticator app.
 - Receive result of payment execution confirmation from Core banking.
 - Redirect the result of successful payment execution to the Web or Mobile app.
-
-**Catch ConnectionNotFound error and invalidate related stored connection model**
 
 #### How to...?
 - [Create deep link](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F#create-deep-link)
