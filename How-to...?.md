@@ -45,6 +45,31 @@ Creation of a Configuration file is related to the [Authentication Service](http
 
 ___
 
+#### ...generate ‘authorization_code’
+
+Service Provider is required to generate an Authorization code for each action which requires SCA. Realization of mechanism to generate Authorization Code has to meet 2 criteria:
+- Authorization code is a unique code for each authorization request;
+- Authorization code is based on transaction amount and payee details in terms of payment initiation authorization request.
+
+For the generation of Authorization code, Salt Edge suggests using Secure Hash Algorithm (SHA-256) or stronger. In simple words, SHA-256 is one of the cryptographic hash functions which has digest length of 256 bits. Several parameters, concatenated with a vertical bar “|”, processed with a hash function as a result create the Authorization code.
+
+**Below are explained examples of the parameters that are used in the generation of Authorization code:**  
+
+###### For payment:   
+`payee_details (dynamic linking parameter) | amount (dynamic linking parameter) | time (datetime parameter) | user_id (basic parameter) | description (basic parameter) | “salt” (random data)`
+
+###### For any other remote action:  
+`time (datetime parameter) | user_id (basic parameter) | description (basic parameter) | “salt” (random parameter in the end for security reasons)`
+
+**The pseudocode that we use to generate the Authorization code looks like this:**
+
+`base64(sha256("payee_details | amount | time | user_id | description | salt")))`
+
+As a result, you have a 256-bit hash, which is the desired Authorization code: 
+`“AB6C616A0E9049E4ADB30A01C1875DE927C5B98845AB35B53E1370531A41482F”`
+
+___
+
 #### ...create ‘authorization’
 
 Identity Service is required to create and store until confirmed an ‘authorization’ with data from received from Core banking request, which is ‘authorization_code’, ‘title’, ‘description’, and ‘user_id’. 
