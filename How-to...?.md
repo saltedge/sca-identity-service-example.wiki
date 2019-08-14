@@ -68,6 +68,8 @@ For the generation of Authorization code, Salt Edge suggests using Secure Hash A
 As a result, you have a 256-bit hash, which is the desired Authorization code: 
 `“AB6C616A0E9049E4ADB30A01C1875DE927C5B98845AB35B53E1370531A41482F”`
 
+Check our ["Authorization code builder example"](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#authorization-code-builder-example) from API documentation.
+
 ___
 
 #### ...create ‘authorization’
