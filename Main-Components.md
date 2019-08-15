@@ -165,6 +165,6 @@ Core banking does not participate in enrollment flow.
 - Execute action/payment.
 
 #### How to...?
-- [Generate authorization code](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F#create-authorization)
+- [Generate ’authorization code’](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F#generate-authorization_code)
 - [Generate ‘title’ and ‘description’](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F#generate-title-and-description) 
 ___
