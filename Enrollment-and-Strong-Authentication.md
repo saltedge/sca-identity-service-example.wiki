@@ -34,19 +34,19 @@ ___
 
 **After either of the flows is completed, enrollment flow continues as following:**  
 - **Authenticator app** creates new ‘connection’ and a pair of RSA keys - ‘private_key’ and ‘public_key’ for the ‘connection’;
-- **Authenticator app** accesses ‘connect_url’ to request creation of new connection on Service Provider side. In request are provided ‘push_token’, ‘public_key’ and ‘app_return_url’;
+- **Authenticator app** accesses ‘connect_url’ to request creation of new connection on Service Provider side. In request are provided ‘push_token’, ‘public_key’ and ‘return_url’;
 - **Authentication Service** sends request to create connection to Identity Service;
-- **Identity Service** creates new ‘connection’, stores ‘push_token’, ‘public_key’ and ‘app_return_url’;
+- **Identity Service** creates new ‘connection’, stores ‘push_token’, ‘public_key’ and ‘return_url’;
 - **Identity Service** returns successful result to Authentication Service.
-- **Authentication Service** requires to identify the Customer, and returns to Authenticator app the ‘redirect_url’;
+- **Authentication Service** requires to identify the Customer, and returns to Authenticator app the ‘sign_in_url’;
 - **Authenticator app** opens Web View;
-- **Authenticator app** accesses ‘redirect_url’;
+- **Authenticator app** accesses ‘sign_in_url’;
 - **Authentication Service** shows to Customer specific “Sign in” page;
 - **Customer** provides his credentials to authenticate;
 - **Authentication Service** sends credentials to Identity Service;
 - **Identity Service** verifies the credentials, and creates ‘access_token’ for ‘connection’ of the particular user;
-- **Identity Service** returns ‘app_return_url’ and ‘access_token’ to Authentication Service;
-- **Authentication Service** via redirect appeals to ‘app_return_url’ with ‘access_token’;
+- **Identity Service** returns ‘return_url’ and ‘access_token’ to Authentication Service;
+- **Authentication Service** via redirect appeals to ‘return_url’ with ‘access_token’;
 - **Authenticator app** receives redirect request, closes the WebView and adds ‘access_token’ to ‘connection’;
 - **Authenticator app** adds new provider ‘connection’;
 - **Authenticator app** adds new provider to the providers list, which is displayed to Customer.
