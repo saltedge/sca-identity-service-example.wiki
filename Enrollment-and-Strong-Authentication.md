@@ -38,9 +38,9 @@ ___
 - **Authentication Service** sends request to create connection to Identity Service;
 - **Identity Service** creates new ‘connection’, stores ‘push_token’, ‘public_key’ and ‘return_url’;
 - **Identity Service** returns successful result to Authentication Service.
-- **Authentication Service** requires to identify the Customer, and returns to Authenticator app the ‘sign_in_url’;
+- **Authentication Service** requires to identify the Customer, and returns to Authenticator app the [Sign in URL (’connect_url’ (2))](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#response-parameters-1);
 - **Authenticator app** opens Web View;
-- **Authenticator app** accesses ‘sign_in_url’;
+- **Authenticator app** accesses [Sign in URL (’connect_url’ (2))](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#response-parameters-1);
 - **Authentication Service** shows to Customer specific “Sign in” page;
 - **Customer** provides his credentials to authenticate;
 - **Authentication Service** sends credentials to Identity Service;
