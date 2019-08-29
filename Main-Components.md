@@ -35,7 +35,7 @@ Decoupled implementation implies that Service Provider is directly asking custom
 - Add ‘access_token’ to the ‘connection’ model and save it persistent storage.
 
 **Process ‘authorization’ (strong authentication flow)**
-- Receive push notifications via FCM/APNS, which contain ‘authorization_id’, ‘connection_id’.
+- Receive push notification via FCM/APNS, which contains ‘authorization_id’, ‘connection_id’.
 - Display push notification to customer.
 - Send request to Authentication Service to get ‘authorization’ by means of ‘authorization_id’ received from push notification.
 - Get in the response from Authentication Service the encrypted ‘authorization’.
@@ -69,19 +69,19 @@ Authentication Service communicates with any Web or Mobile app (e.g. merchant ap
 
 ![Authentication service connection diagram](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/images/wiki-authentication-service.png)
 
-Authentication Service is the first point of contact when accessing Service Provider system, as any initiated by the customer action is primarily getting in Authentication Service, before it is processed further.
+Authentication Service is the first point of contact when accessing Service Provider system, as any initiated by the customer action at first gets to Authentication Service, before it is processed further.
 
 **The purpose** of Authentication Service is to accept and redirect incoming requests, as well as send outgoing requests. More specifically, Authentication Service is required to get credentials and to permit customers to access the specific functionalities, if customer’s credentials are successfully verified by Identity Service. Also, Authentication Service is getting payment orders, which are redirected to the Core banking. All the outgoing requests or responses are also being redirected to the correct destination.
 
 #### Responsibilities
 
 **Authenticate customer and redirect enrollment data (enrollment flow)**
-- Show QR code and Deep Link which contains ‘configuration_url’ for Customer to get configurations and start enrollment process;
+- Show QR code and Deep Link which contain ‘configuration_url’ for Customer to get configurations and start enrollment process;
 - Receive requests from Authenticator app to get configurations via ‘configuration_url’ and respond with ‘connect_url’ and configurations;
 - Redirect request to create new ‘connection’ to Identity Service, providing 'push_token', 'public_key' and 'return_url' .
 - Redirect response from Identity Service to Authenticator app, providing [Sign in URL (’connect_url’ (2))](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#response-parameters-1) and ‘session_token’ for Authenticator app to access specific “Sign in” page.
 - Display “Sign in” web page of the Service Provider, assuming it’s located on Authentication Service.
-- Get from customer credentials or process any alternative method for authentication (depends on the methods used by Service Provider), as well as Second Factor Authentication (2FA), in case it is applicable.
+- Get the customer's credentials or process any alternative method for authentication (depends on the methods used by Service Provider), as well as Second Factor Authentication (2FA), in case it is applicable.
 - Redirect credentials to Identity Service for verification, providing also ‘session_token’.
 - Redirect request from Identity Service to provide ‘access_token’ to the Authenticator app, by means of received from Identity Service ‘return_url’.
 
