@@ -28,13 +28,13 @@ ___
 - **Authentication Service** shows Deep Link and introduces new SCA method on web page;
 - In regards to SCA method, on web page (**Authentication Service**) are displayed instructions how to download Authenticator app, how to enroll account in Authenticator app and use Deep Link, which contains link to configuration file (‘configuration_url’);
 - **Customer** follows instruction, installs Salt Edge Authenticator app on his smartphone;
-- **Customer** taps on Deep Link, Authenticator app is opened and enrollment process is being started automatically;
+- **Customer** taps on Deep Link, Authenticator app opens and enrollment process starts automatically;
 - **Authenticator app** accesses the ‘configuration_url’ to get the configurations;
 - **Authentication Service** responds with ‘connect_url’ and configurations.
 
 **After either of the flows is completed, enrollment flow continues as following:**  
 - **Authenticator app** creates new ‘connection’ and a pair of RSA keys - ‘private_key’ and ‘public_key’ for the ‘connection’;
-- **Authenticator app** accesses ‘connect_url’ to request creation of new connection on Service Provider side. In request are provided ‘push_token’, ‘public_key’ and ‘return_url’;
+- **Authenticator app** accesses ‘connect_url’ to make a request for a new connection on Service Provider's side. The request contains ‘push_token’, ‘public_key’ and ‘return_url’;
 - **Authentication Service** sends request to create connection to Identity Service;
 - **Identity Service** creates new ‘connection’, stores ‘push_token’, ‘public_key’ and ‘return_url’;
 - **Identity Service** returns successful result to Authentication Service.
@@ -64,7 +64,7 @@ ___
 - **Customer** is redirected from Web or Mobile app to “Sign in” web page of Service Provider, assuming web page is located on Authentication Service. Customer provides his credentials to authenticate;
 - **Authentication Service** sends credentials to Identity Service;
 - **Identity Service** verifies the credentials;
-- **Identity Service** returns successful result to Authentication Service.
+- **Identity Service** returns the successful result to Authentication Service.
 - **Authentication Service** signs Customer in. As a result, customer has his accounts and transactions available in Web or Mobile app;
 - **Customer** by means of Web or Mobile app initiates a payment order, providing information on ‘payee’ details and ‘amount’;
 - **Web or Mobile app** sends request to Authentication Service to initiate a payment order, providing ‘payee’ details and ‘amount’;
@@ -90,11 +90,11 @@ ___
 - **Authenticator app** sends the signed ‘confirmation_request’ to confirm 'authorization' to Authentication Service;
 - **Authentication Service** sends signed ‘confirmation_request’ to confirm 'authorization' to Identity Service;
 - **Identity Service** verifies signature of ‘confirmation_request’ with connection ‘public_key’. If signature is successfully verified, Identity Service compares the received ‘authorization_code’ with the ‘authorization_code’ from ‘authorization’;
-- If the received ‘authorization_code’ coincides with the ‘authorization_code’ from ‘authorization’, **Identity Service** returns successful result to Authentication Service;
-- **Authentication Service** return the successful result to Authenticator app;
+- If the received ‘authorization_code’ coincides with the ‘authorization_code’ from ‘authorization’, **Identity Service** returns the successful result to Authentication Service;
+- **Authentication Service** returns the successful result to Authenticator app;
 - **Authenticator app** closes;
-- Simultaneously, **Identity Service** returns successful result to Core banking;
+- Simultaneously, **Identity Service** returns the successful result to Core banking;
 - **Core banking** executes the payment;
-- **Core banking** returns successful result to Authentication Service;
-- **Authentication Service** returns successful result to Web or Mobile app;
+- **Core banking** returns the successful result to Authentication Service;
+- **Authentication Service** returns the successful result to Web or Mobile app;
 - **Web or Mobile app** displays the successful payment execution result to the Customer.
