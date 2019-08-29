@@ -1,4 +1,4 @@
-## This WIKI is a `Technical Overview` to complete Strong Customer Authentication (SCA) solution developed by Salt Edge
+## This WIKI is a `Technical Overview` to the complete Strong Customer Authentication (SCA) solution developed by Salt Edge
   
 ### There are 3 projects that compose the SCA solution:
 ###### - [Example of Identity Service](https://github.com/saltedge/sca-identity-service-example) - add-on to Identity Service with necessary functions  
@@ -6,7 +6,7 @@
 ###### - [Salt Edge Authenticator app for iOS](https://github.com/saltedge/sca-authenticator-ios) - mobile application for end-user interaction  
 ___
 
-**Please inspect the following topics to get general understanding of product components and the data flow of complete solution implementation**
+**Please inspect the following topics to get a general understanding of the product components and the data flow of the complete solution implementation**
 
 - [Introduction](https://github.com/saltedge/sca-identity-service-example/wiki/Introduction)
 
