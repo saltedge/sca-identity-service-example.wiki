@@ -1,6 +1,6 @@
 **[Salt Edge Authenticator app](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#salt-edge-authenticator-app)** (or **Authenticator app**)- user-facing application for interaction with end-user. Mobile application is available on iOS and Android platforms.
 
-**Service Provider** - is a computing system that provides some type of service to end-users and/or organizations. In our case by Service Provider is meant system of the Bank or other financial institution (Account Service Payment Service Provider (ASPSP)).
+**Service Provider** - a computing system that provides some type of service to end-users and/or organizations. In our case, Service Provider means a system of the bank or another financial institution (Account Service Payment Service Provider (ASPSP)).
 
 **[Core Banking](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#core-banking)** - main part of Service Provider system that processes and stores transactions.
 
