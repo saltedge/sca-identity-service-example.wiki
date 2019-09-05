@@ -15,6 +15,10 @@ ___
 
 In QR code is encoded the link to the configuration data. For the purpose that any Customer will be able to scan either with Authenticator app or any other side QR code scanning app, the QR code has actually the above mentioned Deep Link encoded inside. In both cases, Customer directly accesses enrollment process.
 
+The following Google API can be used to get a perfect QR code image:  
+`https://chart.apis.google.com/chart?cht=qr&chs=300x300&chl=www.saltedge.com`  
+Replace `www.saltedge.com` with link to the configuration file, and adjust the size if necessary (e.g. `300x300` > `400x400`).
+
 Creation of a QR code is related to the [Authentication Service](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#authentication-service)
 ___
 
