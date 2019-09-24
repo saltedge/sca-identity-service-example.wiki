@@ -256,9 +256,7 @@ The transactions risk analysis comes with the most complex set of conditions. In
 ___
 </details>
 
-**Out of SCA scope transactions:**
-
-Additionally, we would like to describe 2 types of transactions worth mentioning that are out of SCA scope:
+**Out of SCA scope transactions:** additionally, we would like to describe 2 types of transactions worth mentioning that are out of SCA scope:
 
 <details>
   <summary><b>MOTO Transactions</b></summary>
