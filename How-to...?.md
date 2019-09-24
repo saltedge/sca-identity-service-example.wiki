@@ -129,7 +129,8 @@ The intent of PSD2 is to make SCA a requirement for all online transactions to m
 
 The proposed by RTS exemptions ensure for customers to still enjoy fast shopping experiences, having in place the additional security layer on the larger and/or less frequent payments.
 
-The exemptions are explained by [COMMISSION DELEGATED REGULATION (EU) 2018/389 of 27 November 2017, CHAPTER III, “EXEMPTIONS FROM STRONG CUSTOMER AUTHENTICATION”](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32018R0389&from=EN).
+The exemptions are explained by  
+[COMMISSION DELEGATED REGULATION (EU) 2018/389 of 27 November 2017, CHAPTER III, “EXEMPTIONS FROM STRONG CUSTOMER AUTHENTICATION”](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32018R0389&from=EN).
 
 <details>
   <summary><b>Exemption "Payment account information"</b></summary>
