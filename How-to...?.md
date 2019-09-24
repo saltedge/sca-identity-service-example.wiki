@@ -1,10 +1,10 @@
-* [...create Deep Link](#create-deep-link)
-* [...create QR code](#create-qr-code)
-* [...create configuration file](#create-configuration-file)
-* [...generate ‘authorization_code’](#generate-authorization_code)
-* [...create ‘authorization’](#create-authorization)
-* [...generate ‘title’ and ‘description’](#generate-title-and-description)
-* [...apply Exemptions](#apply-exemptions)
+* [...create Deep Link?](#create-deep-link)
+* [...create QR code?](#create-qr-code)
+* [...create configuration file?](#create-configuration-file)
+* [...generate ‘authorization_code’?](#generate-authorization_code)
+* [...create ‘authorization’?](#create-authorization)
+* [...generate ‘title’ and ‘description’?](#generate-title-and-description)
+* [...apply Exemptions?](#apply-exemptions)
 
 
 ___
