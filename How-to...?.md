@@ -1,3 +1,14 @@
+* [...create Deep Link](#create-deep-link)
+* [...create QR code](#create-qr-code)
+* [...create configuration file](#create-configuration-file)
+* [...generate ‘authorization_code’](#generate-authorization_code)
+* [...create ‘authorization’](#create-authorization)
+* [...generate ‘title’ and ‘description’](#generate-title-and-description)
+* [...apply Exemptions](#apply-exemptions)
+
+
+___
+
 #### ...create Deep Link
 
 Deep Link is structured as following:
@@ -109,5 +120,10 @@ Service Provider is required to generate a convenient message which customer wil
 - Message should contain transparent data, taking into consideration exchange rates, fees, or other details, if applicable.
 
 Generation of Title and Description is related to the [Core banking](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#core-banking)
+
+___
+
+#### ...apply Exemptions
+
 
 ___
