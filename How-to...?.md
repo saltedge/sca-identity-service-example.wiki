@@ -143,6 +143,7 @@ The access to payment accounts information is granted once for 90 days, after wh
 * Apply SCA on request to grant access to payments accounts information for the next 90 days;
 * Apply SCA on request once 90 days period is expired (e.g. token is expired).
 
+___
 </details>
 
 <details>
@@ -157,6 +158,7 @@ The exemption is applied only if single transaction does not exceed 50 Euro and 
 * Apply SCA if POS total spent amount is > 150 Euro, from last successful payment authorization;
 * Apply SCA if five POS transactions are already completed with exemption from last successful payment authorization.
 
+___
 </details>
 
 <details>
@@ -167,6 +169,7 @@ This exemption is applied when a customer pays on unattended payment terminal fo
 *Appliance:*  
 * Identify the unattended payment terminal related to transport/parking fees and apply exemption (no SCA).
 
+___
 </details>
 
 <details>
@@ -182,6 +185,7 @@ This exemption allows customers who regularly make payments at a given business,
 * Apply SCA when customer adds or modifies trusted beneficiary;
 * Apply exemption (no SCA) when customer makes payment to trusted beneficiary.
 
+___
 </details>
 
 <details>
@@ -195,6 +199,7 @@ The first recurring transaction has to be set up by customer and authorized with
 * Apply SCA to establish recurring agreement;
 * Apply exemption (no SCA) on automatic withdrawals, in case amount and payee is same as for the initial transaction.
 
+___
 </details>
 
 <details>
@@ -205,6 +210,7 @@ This exemption is applied to “payments to self” also known as “internal tr
 *Appliance:*  
 * Apply exemption (no SCA) for all payment transfers between own accounts.
 
+___
 </details>
 
 <details>
@@ -219,6 +225,7 @@ The exemption is applied only if single transaction does not exceed 30 Euro and 
 * Apply SCA if total spent amount is > 100 Euro, from last successful payment authorization;
 * Apply SCA if five POS transactions are already completed with exemption from last successful payment authorization.
 
+___
 </details>
 
 <details>
@@ -226,6 +233,7 @@ The exemption is applied only if single transaction does not exceed 30 Euro and 
 
 Here exemption implies B2B transactions made between two corporations. These are free from SCA when the payment method used, is a payment instrument dedicated to make such B2B payments and is executed in a secure way. The list of exemptions and out-of-score scenarios is extensive and relies heavily on PSP, scheme, and regulatory interpretation. B2B transactions are subject to secure corporate payment processes and protocols, and if there are none, SCA should be applied.
 
+___
 </details>
 
 <details>
@@ -245,6 +253,7 @@ Low-risk transactions — transactions that have been assessed as low risk after
 
 The transactions risk analysis comes with the most complex set of conditions. In order to apply such an exemption, please investigate the details of analysis from Article 18, where are explained the analysis conditions, like customer’s spending/behavioural pattern, unusual device access, authentication fraud, abnormal/high risk location and others.
 
+___
 </details>
 
 **Out of SCA scope transactions:**
@@ -256,6 +265,7 @@ Additionally, we would like to describe 2 types of transactions worth mentioning
 
 Mail Order and Telephone Orders (MOTO) transactions are completely exempted from SCA. This type of transaction is not considered as ‘electronic’ payment. Card details collected over the phone/mail fall outside the scope of the SCA. Hence, payments via mail/phone order do not require authorization.
 
+___
 </details>
 
 <details>
@@ -263,5 +273,6 @@ Mail Order and Telephone Orders (MOTO) transactions are completely exempted from
 
 These are the payments where the issuer or the acquirer of the payment card are not based in Europe, resulting in exemption from SCA. This means that executing payments in Europe from non-European shoppers will not be a problem. With card issued in the US, one can simply purchase goods from UK, without action authorization via SCA.
 
+___
 </details>
 ___
