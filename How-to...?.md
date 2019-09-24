@@ -125,5 +125,142 @@ ___
 
 #### ...apply Exemptions
 
+The intent of PSD2 is to make SCA a requirement for all online transactions to mitigate any possible risk. However, exemptions, affected by several rules, may apply. Payment Service Provider have an opportunity to apply the exemption that is most appropriate for the specific type of transaction.
 
+The proposed by RTS exemptions ensure for customers to still enjoy fast shopping experiences, having in place the additional security layer on the larger and/or less frequent payments.
+
+The exemptions are explained by [COMMISSION DELEGATED REGULATION (EU) 2018/389 of 27 November 2017, CHAPTER III, “EXEMPTIONS FROM STRONG CUSTOMER AUTHENTICATION”](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32018R0389&from=EN).
+
+<details>
+  <summary><b>Exemption "Payment account information"</b></summary>
+  
+Under “payment account information” are implied the payment account details, payment account balances, transactions executed in the last 90 days.
+
+The access to payment accounts information is granted once for 90 days, after what customer passes Strong Customer Authentication (e.g. after SCA token is provided with an expiration date `today + 90 days`). Each subsequent access to the information is exempted from SCA for this period. If it has already been 90 days since your customer last accessed the payment accounts information, SCA will be applied again to prolong the period for another 90 days.
+
+*Appliance:*  
+* Apply SCA on request to grant access to payments accounts information for the next 90 days;
+* Apply SCA on request once 90 days period is expired (e.g. token is expired).
+
+</details>
+
+<details>
+  <summary><b>Exemption "Contactless payments at point of sale"</b></summary>
+
+The contactless electronic payment transactions at point of sale (POS) are exempted from SCA, but partially. This exemption is proposed to keep the positive customer experience for everyday shopping, although expensive purchases have to be authorized.
+
+The exemption is applied only if single transaction does not exceed 50 Euro and the total amount of transactions done does not exceed 150 Euro. There is also a limit to 5 consecutive transactions without SCA from the last successful authentication. PSP needs to track the number of times this exemption has been used and decide when action authorization is required.
+
+*Appliance:*  
+* Apply SCA if POS transaction amount is > 50 Euro;
+* Apply SCA if POS total spent amount is > 150 Euro, from last successful payment authorization;
+* Apply SCA if five POS transactions are already completed with exemption from last successful payment authorization.
+
+</details>
+
+<details>
+  <summary><b>Exemption "Unattended terminals in road transport and parking"</b></summary>
+
+This exemption is applied when a customer pays on unattended payment terminal for the purpose of paying a transport fare or a parking fee.
+
+*Appliance:*  
+* Identify the unattended payment terminal related to transport/parking fees and apply exemption (no SCA).
+
+</details>
+
+<details>
+  <summary><b>Exemption "Trusted beneficiaries"</b></summary>
+
+Under trusted beneficiaries are implied ”whitelisted merchants & payees” to whom your customers may make money transfers without SCA (exemption applied).
+
+In case the PSP maintains this feature (e.g. in Web/Mobile banking), customers can assign businesses and recipients to a whitelist of “Trusted Beneficiaries”. To add or modify the list, the action should be confirmed with SCA. Whitelisted entities will be exempted from SCA.
+
+This exemption allows customers who regularly make payments at a given business, or regularly make transfers to friend/family member to never worry about SCA from the point when merchant/payee is added as a trusted beneficiary.
+
+*Appliance:*  
+* Apply SCA when customer adds or modifies trusted beneficiary;
+* Apply exemption (no SCA) when customer makes payment to trusted beneficiary.
+
+</details>
+
+<details>
+  <summary><b>Exemption "Recurring transactions"</b></summary>
+
+The “recurring” transactions are transactions initiated by the payee (merchant) on behalf of the customer, for example the monthly payments in the form of memberships, subscriptions, installments, etc.
+
+The first recurring transaction has to be set up by customer and authorized with Strong Customer Authentication (customer establishes recurring agreement). Subsequent automatic withdrawals will not require SCA. The sum and merchant of each consecutive recurring transaction must be the same every billing period in order for the transaction to be exempted from SCA.
+
+*Appliance:*  
+* Apply SCA to establish recurring agreement;
+* Apply exemption (no SCA) on automatic withdrawals, in case amount and payee is same as for the initial transaction.
+
+</details>
+
+<details>
+  <summary><b>Exemption "Credit transfers between accounts held by the same natural or legal person"</b></summary>
+
+This exemption is applied to “payments to self” also known as “internal transfers”, i.e. when the payer and the payee are the same entity with the same account at the PSP. This type of payment is performed inside the PSP infrastructure and is fully controlled by PSP, which is making it a risk-free transaction.
+
+*Appliance:*  
+* Apply exemption (no SCA) for all payment transfers between own accounts.
+
+</details>
+
+<details>
+  <summary><b>Exemption "Low-value transactions"</b></summary>
+
+The low value payment transactions are the payment transactions initiated remotely (on the internet or through a device that can be used for distance communication), and are exempted from SCA as there is less risk for fraudulent activities to take place when amount is low.
+
+The exemption is applied only if single transaction does not exceed 30 Euro and the total amount of transactions done does not exceed 100 Euro. There is also a limit to 5 consecutive transactions without SCA from the last successful authentication. PSP needs to track the number of times this exemption has been used and decide when action authorization is required.
+
+*Appliance:*  
+* Apply SCA if transaction amount is > 30 Euro;
+* Apply SCA if total spent amount is > 100 Euro, from last successful payment authorization;
+* Apply SCA if five POS transactions are already completed with exemption from last successful payment authorization.
+
+</details>
+
+<details>
+  <summary><b>Exemption "Secure corporate payment processes and protocols"</b></summary>
+
+Here exemption implies B2B transactions made between two corporations. These are free from SCA when the payment method used, is a payment instrument dedicated to make such B2B payments and is executed in a secure way. The list of exemptions and out-of-score scenarios is extensive and relies heavily on PSP, scheme, and regulatory interpretation. B2B transactions are subject to secure corporate payment processes and protocols, and if there are none, SCA should be applied.
+
+</details>
+
+<details>
+  <summary><b>Exemption "Transaction risk analysis"</b></summary>
+
+Low-risk transactions — transactions that have been assessed as low risk after the real time transaction risk analysis. To apply this exemption, the PSP should define the fraud rate for the specific transaction to be below the approved threshold, and the transaction value cannot exceed 500 Euro. The thresholds are divided to 2 types - “Remote electronic card-based payments” and “Remote electronic credit transfers”.
+
+*Threshold for remote electronic card-based payments:*  
+* 0.13% to exempt transactions below 100 Euro
+* 0.06% to exempt transactions below 250 Euro
+* 0.01% to exempt transactions below 500 Euro
+
+*Threshold for remote electronic credit transfers:*  
+* 0.015% to exempt transactions below 100 Euro
+* 0.010% to exempt transactions below 250 Euro
+* 0.005% to exempt transactions below 500 Euro
+
+The transactions risk analysis comes with the most complex set of conditions. In order to apply such an exemption, please investigate the details of analysis from Article 18, where are explained the analysis conditions, like customer’s spending/behavioural pattern, unusual device access, authentication fraud, abnormal/high risk location and others.
+
+</details>
+
+**Out of SCA scope transactions:**
+
+Additionally, we would like to describe 2 types of transactions worth mentioning that are out of SCA scope:
+
+<details>
+  <summary><b>MOTO Transactions</b></summary>
+
+Mail Order and Telephone Orders (MOTO) transactions are completely exempted from SCA. This type of transaction is not considered as ‘electronic’ payment. Card details collected over the phone/mail fall outside the scope of the SCA. Hence, payments via mail/phone order do not require authorization.
+
+</details>
+
+<details>
+  <summary><b>“Inter-regional” or “one leg out” transactions</b></summary>
+
+These are the payments where the issuer or the acquirer of the payment card are not based in Europe, resulting in exemption from SCA. This means that executing payments in Europe from non-European shoppers will not be a problem. With card issued in the US, one can simply purchase goods from UK, without action authorization via SCA.
+
+</details>
 ___
