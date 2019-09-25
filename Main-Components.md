@@ -157,7 +157,7 @@ Core banking does not participate in enrollment flow.
 
 **Analyze and execute payment order data**
 - Analyze the incoming request for action initiation. It is necessary to analyze the type of action initiation - it might be either access request (AIS), payment initiation (PIS), or any other type.
-- Verify whether SCA has to be initiated. Check whether an exemption has to be applied, or the action requires strong authentication.
+- Verify whether SCA has to be initiated. Check whether an exemption has to be applied, or the action requires strong customer authentication.
 - Generate ‘authorization_code’, linking it to the specific payment amount and the specific payee of the transaction (for payment initiation).
 - Transform action/payment data into the convenient for customer message with ‘title’ and ‘description’.
 - Send request to Identity Service to initiate SCA, providing ‘authorization_code’, ‘title’ and ‘description’.
@@ -167,4 +167,5 @@ Core banking does not participate in enrollment flow.
 #### How to...?
 - [Generate ’authorization code’](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F#generate-authorization_code)
 - [Generate ‘title’ and ‘description’](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F#generate-title-and-description) 
+- [Apply Exemptions](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F#apply-exemptions)  
 ___
