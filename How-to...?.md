@@ -1,6 +1,7 @@
 * [...create Deep Link?](#create-deep-link)
 * [...create QR code?](#create-qr-code)
 * [...create configuration file?](#create-configuration-file)
+* [...correctly fit Logo?](#correctly-fit-logo)  
 * [...generate ‘authorization_code’?](#generate-authorization_code)
 * [...create ‘authorization’?](#create-authorization)
 * [...generate ‘title’ and ‘description’?](#generate-title-and-description)
