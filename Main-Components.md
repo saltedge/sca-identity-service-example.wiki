@@ -103,7 +103,7 @@ Authentication Service is the first point of contact when accessing Service Prov
 #### How to...?
 - [Create deep link](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F#create-deep-link)
 - [Create QR code](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F#create-qr-code)
-- [Create configuration file](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F#create-configuration-file)
+- [Create configuration](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F#create-configuration)
 ___
 
 ## Identity Service
