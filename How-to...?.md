@@ -62,9 +62,9 @@ ___
 
 #### ...correctly fit Logo
 
-Service Provider always represents a Brand name with unique logo. To have this logo displayed correctly in Salt Edge Authenticator app, please use the **square logo (1:1)**. In Salt Edge Authenticator app, it will fit the circle. Scheme below explain what kind of result you will get with your square logo. 
+Service Provider always represents a Brand name with unique logo. To have this logo displayed correctly in Salt Edge Authenticator app, please use the **square logo (1:1)**. In Salt Edge Authenticator app, it will fit the circle. Scheme below explain what kind of result you will get. 
 
-
+![Logo builder scheme](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/images/logo_scheme.png)
 ___
 
 #### ...generate ‘authorization_code’
