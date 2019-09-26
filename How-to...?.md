@@ -60,6 +60,13 @@ Creation of a Configuration file is related to the [Authentication Service](http
 
 ___
 
+#### ...correctly fit Logo
+
+Service Provider always represents a Brand name with unique logo. To have this logo displayed correctly in Salt Edge Authenticator app, please use the **square logo (1:1)**. In Salt Edge Authenticator app, it will fit the circle. Scheme below explain what kind of result you will get with your square logo. 
+
+
+___
+
 #### ...generate ‘authorization_code’
 
 Service Provider is required to generate an Authorization code for each action which requires SCA. Realization of mechanism to generate Authorization Code has to meet 2 criteria:
