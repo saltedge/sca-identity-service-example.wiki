@@ -33,7 +33,7 @@ Replace `www.saltedge.com` with link to the configuration file, and adjust the s
 Creation of a QR code is related to the [Authentication Service](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#authentication-service)
 ___
 
-#### ...create configuration file
+#### ...create Configuration
 
 The following data (as simple JSON) is required to be provided from public resource (e.g. stored in configuration file):
 - `connect_url`, ***required*** - Authentication Service connect URL;
