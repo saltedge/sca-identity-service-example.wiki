@@ -29,7 +29,7 @@ In QR code is encoded the link to the configuration data. For the purpose that a
 
 The following Google API can be used to get a perfect QR code image:  
 `https://chart.apis.google.com/chart?cht=qr&chs=300x300&chl=www.saltedge.com`  
-Replace `www.saltedge.com` with link to the configuration file, and adjust the size if necessary (e.g. `300x300` > `400x400`).
+Replace `www.saltedge.com` with Deep Link to the configuration file, and adjust the size if necessary (e.g. `300x300` > `400x400`).
 
 Creation of a QR code is related to the [Authentication Service](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#authentication-service)
 ___
