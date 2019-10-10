@@ -18,7 +18,7 @@ Deep Link is structured as following:
 authenticator://saltedge.com/connect?configuration=https://www.example.com/configuration
 ```
 
-`https://www.example.com/configuration` is the link to the configuration data, which has to be replaced by the own specific link. First part is untouchable schema.
+`https://www.example.com/configuration` is the link to the configuration data, which has to be replaced by the own specific link. First part is untouchable schema ([API documentation](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#deep-link)).
 
 Creation of a Deep Link is related to the [Authentication Service](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#authentication-service)
 ___
