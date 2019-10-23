@@ -16,5 +16,5 @@
 
 ### [Before Going LIVE](https://github.com/saltedge/sca-identity-service-example/wiki/Before-going-LIVE)
 
-### [Multi-license](https://github.com/saltedge/sca-identity-service-example/wiki/Multi-license)
+#### [Multi-license](https://github.com/saltedge/sca-identity-service-example/wiki/Multi-license)
  
