@@ -1,7 +1,20 @@
-### [Homepage](https://github.com/saltedge/sca-identity-service-example/wiki)
-
+#### [Homepage](https://github.com/saltedge/sca-identity-service-example/wiki)
 ### [Introduction](https://github.com/saltedge/sca-identity-service-example/wiki/Introduction)  
 ### [Glossary](https://github.com/saltedge/sca-identity-service-example/wiki/Glossary)  
-### [Enrollment and Strong Authentication](https://github.com/saltedge/sca-identity-service-example/wiki/Enrollment-and-Strong-Authentication)
+### [Enrollment & Strong Authentication](https://github.com/saltedge/sca-identity-service-example/wiki/Enrollment-and-Strong-Authentication)
+  - [Enrollment Process](https://github.com/saltedge/sca-identity-service-example/wiki/Enrollment-and-Strong-Authentication#enrollment-process)
+  - [Strong Authentication Process](https://github.com/saltedge/sca-identity-service-example/wiki/Enrollment-and-Strong-Authentication#strong-authentication-process)
 
+### [Main Components](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components)
+  - [Salt Edge Authenticator app](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#salt-edge-authenticator-app)
+  - [Push Service](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#push-service)
+  - [Authentication Service](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#authentication-service)
+  - [Identity Service](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#identity-service)
+  - [Core banking](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#core-banking)
+
+### [How to...?](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F)
+
+### [Before Going LIVE](https://github.com/saltedge/sca-identity-service-example/wiki/Before-going-LIVE)
+
+### [Multi-license](https://github.com/saltedge/sca-identity-service-example/wiki/Multi-license)
  
