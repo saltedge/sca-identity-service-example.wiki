@@ -20,12 +20,16 @@ authenticator://saltedge.com/connect?configuration=https://www.example.com/confi
 
 `https://www.example.com/configuration` is the link to the configuration data, which has to be replaced by the own specific link. First part is untouchable schema ([API documentation](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#deep-link)).
 
+Besides, the Deep Link may contain additional data for instant enrollment, namely `connect_query` ([API documentation](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#deep-link)). With this feature, if customer is already authenticated inside Web/Mobile banking app, a personalized Deep Link (QR code) may be provided to the customer, containing `connect_query`. As a result, customer avoids additional authentication step upon enrollment process, if already authenticated.
+
+More information on the Enrollment process can be found [here](https://github.com/saltedge/sca-identity-service-example/wiki/Enrollment-and-Strong-Authentication#enrollment-process).
+
 Creation of a Deep Link is related to the [Authentication Service](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#authentication-service)
 ___
 
 #### ...create QR code
 
-In QR code is encoded the link to the configuration data. For the purpose that any Customer will be able to scan either with Authenticator app or any other side QR code scanning app, the QR code has actually the above mentioned Deep Link encoded inside. In both cases, Customer directly accesses enrollment process.
+In QR code is encoded the link to the configuration data. For the purpose that any Customer will be able to scan either with Authenticator app or any other side QR code scanning app, the QR code has actually the above mentioned Deep Link encoded inside. In both cases, customer directly accesses enrollment process.
 
 The following Google API can be used to get a perfect QR code image:  
 `https://chart.apis.google.com/chart?cht=qr&chs=300x300&chl=www.saltedge.com`  
