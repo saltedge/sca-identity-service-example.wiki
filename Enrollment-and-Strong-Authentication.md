@@ -23,9 +23,9 @@ ___
 - **Authenticator app** accesses the ‘configuration_url’ to get the configurations;
 - **Authentication Service** responds with ‘connect_url’ and configurations.
 
-**QR code scanning flow:**  
+**Accessing Deep Link flow:**  
 - **Customer** accesses web page/mobile app of Service Provider from smartphone, assuming web page is located on Authentication Service;
-- **Authentication Service** shows Deep Link and introduces new SCA method on web page;
+- **Authentication Service** shows Deep Link button and introduces new SCA method on web page;
 - In regards to SCA method, on web page (**Authentication Service**) are displayed instructions how to download Authenticator app, how to enroll account in Authenticator app and use Deep Link, which contains link to configuration file (‘configuration_url’);
 - **Customer** follows instruction, installs Salt Edge Authenticator app on his smartphone;
 - **Customer** taps on Deep Link, Authenticator app opens and enrollment process starts automatically;
