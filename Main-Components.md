@@ -76,7 +76,7 @@ Authentication Service is the first point of contact when accessing Service Prov
 #### Responsibilities
 
 **Authenticate customer and redirect enrollment data (enrollment flow)**
-- Show QR code and Deep Link which contain ‘configuration_url’ for Customer to get configurations and start enrollment process;
+- Show QR code and Deep Link which contain ‘configuration_url’ (optionally, also the [`connect_query`](https://github.com/saltedge/sca-identity-service-example/wiki/How-to...%3F#create-deep-link)) for Customer to get configurations and start enrollment process;
 - Receive requests from Authenticator app to get configurations via ‘configuration_url’ and respond with ‘connect_url’ and configurations;
 - Redirect request to create new ‘connection’ to Identity Service, providing 'push_token', 'public_key' and 'return_url' .
 - Redirect response from Identity Service to Authenticator app, providing [Sign in URL (’connect_url’ (2))](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#response-parameters-1) and ‘session_token’ for Authenticator app to access specific “Sign in” page.
