@@ -58,7 +58,15 @@ Besides the standard enrollment flow, where customer passes authentication in Sa
 <details>
   <summary><b>Click here for more information regarding the "Dynamic Connect"</b></summary>
 
+[![Authenticator_Enrollment_-_Sequence_Diagram](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/images/enrollment-sequence-diagram.svg)](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/images/enrollment-sequence-diagram.svg)
 
+**Click on IMAGE to enlarge the Sequence Diagram.**
+
+*Flow starts with introduction of Strong Customer Authentication by Service Provider. Here, Customer authenticates himself as a first step. Then, Customer has 2 choices, either to scan QR code using Authenticator app, or to access Deep Link if seeing the SCA instructions directly from a smartphone.*
+
+In comparison to the standard Connect flow, the Dynamic Connect flow presumes that Customer is already authenticated. Hence, for Customer are provided personalized QR code and Deep Link, which contain the `connect_query` parameter for `user` identification by Identity Service. For this reason, with "POST /connections" request, is also provided additional authentication parameter and in return Salt Edge Authenticator app receives `access_token` after what QR code is scanned or Deep Link is accessed.
+
+The Dynamic Connect flow for enrollment eases the enrollment procedure, not requesting the Customer to pass the familiar authentication flow inside Salt Edge Authenticator app, in case Customer has already passed authentication flow on side of Web/Mobile app. Salt Edge suggests for the "Authorized QR code/Deep Link" (which contains `connect_query`) to have the expiration time, being refreshed e.g. every 5 minutes.
 
 </details>
 
