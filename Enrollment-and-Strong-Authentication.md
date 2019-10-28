@@ -51,6 +51,17 @@ ___
 - **Authenticator app** adds new provider ‘connection’;
 - **Authenticator app** adds new provider to the providers list, which is displayed to Customer.
 
+#### Dynamic Connect
+
+Besides the standard enrollment flow, where customer passes authentication in Salt Edge Authenticator's Web View, provider has a possibility to generate the Deep Link (QR code) with additional parameter `connect_query` to identify the customer ([API documentation](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#deep-link)). The Dynamic Connect presumes that customer has already passed the authentication process, resulting in a personalized Deep Link (QR code).
+ 
+<details>
+  <summary><b>Click here for more information regarding the "Dynamic Connect"</b></summary>
+
+
+
+</details>
+
 ___
 
 ## Strong Authentication Process
