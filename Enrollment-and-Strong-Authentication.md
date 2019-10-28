@@ -58,7 +58,7 @@ Besides the standard enrollment flow, where customer passes authentication in Sa
 <details>
   <summary><b>Click here for more information regarding the "Dynamic Connect"</b></summary>
 
-[![Authenticator_Enrollment_-_Sequence_Diagram](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/images/enrollment-sequence-diagram.svg)](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/images/enrollment-sequence-diagram.svg)
+[![Authenticator_Enrollment_-_Sequence_Diagram](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/images/enrollment-sequence-diagram-dynamic-connect.svg)](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/images/enrollment-sequence-diagram-dynamic-connect.svg)
 
 **Click on IMAGE to enlarge the Sequence Diagram.**
 
