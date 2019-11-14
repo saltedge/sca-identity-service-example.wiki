@@ -6,7 +6,7 @@
 * [...create ‘authorization’?](#create-authorization)
 * [...generate ‘title’ and ‘description’?](#generate-title-and-description)
 * [...apply Exemptions?](#apply-exemptions)
-
+* [...detect potential fraud?](#detect-potential-fraud)
 
 ___
 
