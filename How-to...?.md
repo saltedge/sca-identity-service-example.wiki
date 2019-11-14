@@ -287,3 +287,13 @@ ___
 </details>
 
 ___
+
+#### ...detect potential fraud?
+
+Salt Edge Authentication has a role of authorizing actions initiated by customer. With implementation of additional logic inside Identity Service, service provider receives an answer from the customer. The answer on the `authorization_request` is either “approved” or “denied”. With analysis of the response pattern, service provider might detect some strange and potentially fraudulent behavior. Below is described the potential situation example.
+
+- Customer receives 5 or more authorization_requests for sign in or any other remote action within a certain period of time (e.g. half an hour), and as a result all actions were "denied" by customer. This behavior might be an attack to the customer account authentication page, or similar.
+
+For this response pattern, Salt Edge suggest for service provider to setup the customer responses monitoring/analysis, and to warn/send alert to the anti-fraud system, according to the security policy. Prevention of further attacks potentially might be temporary/permanent blocking the customer from any actions from remote channels.
+
+___
