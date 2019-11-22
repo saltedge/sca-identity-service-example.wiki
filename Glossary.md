@@ -12,7 +12,7 @@
 
 **Third Party Provider (TPP)** - is an authorized online service provider that has been introduced as part of Open Banking/PSD2. They exist outside of your relationship with the bank (ASPSP), but may be involved in the online transactions bank carries out.
 
-**Strong Customer Authentication** - authentication based on the use of two or more elements categorized as knowledge (something only the user knows), possession (something only the user possesses) and inherence (something the user is) that are independent, in that the breach of one does not compromise the reliability of the others,  and is designed in such a way as to protect the confidentiality of the authentication  data.
+**Strong Customer Authentication (SCA)** - authentication based on the use of two or more elements categorized as knowledge (something only the user knows), possession (something only the user possesses) and inherence (something the user is) that are independent, in that the breach of one does not compromise the reliability of the others,  and is designed in such a way as to protect the confidentiality of the authentication  data.
 
 **Dynamic Linking** - process of linking authentication code to the specific payment amount and the specific payee of the transaction.
 
