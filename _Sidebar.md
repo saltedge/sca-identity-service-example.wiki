@@ -1,7 +1,7 @@
 #### [Homepage](https://github.com/saltedge/sca-identity-service-example/wiki)
 ### [Introduction](https://github.com/saltedge/sca-identity-service-example/wiki/Introduction)  
 ### [Glossary](https://github.com/saltedge/sca-identity-service-example/wiki/Glossary)  
-### [Essential-features](https://github.com/saltedge/sca-identity-service-example/wiki/Essential-features)
+### [Essential Features](https://github.com/saltedge/sca-identity-service-example/wiki/Essential-features)
   - [Enrollment Process](https://github.com/saltedge/sca-identity-service-example/wiki/Essential-features#enrollment-process)
   - [Strong Authentication Process](https://github.com/saltedge/sca-identity-service-example/wiki/Essential-features#strong-authentication-process)
 
