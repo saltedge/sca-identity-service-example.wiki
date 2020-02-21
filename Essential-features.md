@@ -7,6 +7,8 @@ ___
 
 ## Enrollment Process
 
+The standard enrollment process presumes that Customer passes the authentication (identification) flow inside Salt Edge Authenticator app, after which the linking of the SCA application and Customer profile on Service Provider side takes place.
+
 [![Authenticator_Enrollment_-_Sequence_Diagram](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/images/enrollment-sequence-diagram.svg)](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/images/enrollment-sequence-diagram.svg)
 
 **Click on IMAGE to enlarge the Sequence Diagram.**
@@ -55,6 +57,8 @@ ___
 
 ## Strong Authentication Process
 
+Strong Customer Authentication is the main process of the Customer action authorization. When Customer initiates an electronic payment transaction or carries out any action through a remote channel which may imply a risk of payment fraud or other abuses, the initiated action has to be authorized, proving to Service Provider that Customer is Customer.
+
 [![Authenticator_Strong_Authentication_-_Sequence_Diagram](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/images/strong-authentication-sequence-diagram.svg)](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/images/strong-authentication-sequence-diagram.svg)
 
 **Click on IMAGE to enlarge the Sequence Diagram.**
@@ -65,7 +69,7 @@ ___
 - **Authentication Service** sends credentials to Identity Service;
 - **Identity Service** verifies the credentials;
 - **Identity Service** returns the successful result to Authentication Service.
-- **Authentication Service** signs Customer in. As a result, customer has his accounts and transactions available in Web or Mobile app;
+- **Authentication Service** signs Customer in (at this point SCA is also required, but omitted in order to clarify the process by payment initiation example). As a result, customer has his accounts and transactions available in Web or Mobile app;
 - **Customer** by means of Web or Mobile app initiates a payment order, providing information on ‘payee’ details and ‘amount’;
 - **Web or Mobile app** sends request to Authentication Service to initiate a payment order, providing ‘payee’ details and ‘amount’;
 - **Authentication Service** sends the payment initiation request to Core banking;
