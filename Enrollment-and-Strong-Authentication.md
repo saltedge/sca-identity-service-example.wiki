@@ -1,4 +1,4 @@
-**Below are covered 2 main flows of Salt Edge SCA solution:**  
+**In this section are covered 2 essential flows of Salt Edge SCA solution:**  
 - [Enrollment process](#enrollment-process) - where customer connects Service Provider in Salt Edge Authenticator app; and 
 - [Strong Authentication process](#strong-authentication-process) - where customer authorizes any initiated action in Salt Edge Authenticator app (e.g. payment order, add account to TPP app, etc.).
 
