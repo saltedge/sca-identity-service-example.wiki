@@ -7,7 +7,7 @@ ___
 
 #### Instant Enrollment
 
-Besides the standard enrollment flow, where customer passes authentication in Salt Edge Authenticator's via Web View, Service Provider has a possibility to generate the Deep Link (QR code) with additional parameter `connect_query` to identify the customer: ([API documentation](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#deep-link)). The Instant Enrollment presumes that customer has already passed the authentication process, resulting in a personalized Deep Link (QR code).
+Besides the standard enrollment flow, where customer passes authentication in Salt Edge Authenticator's via Web View, Service Provider has a possibility to generate the Deep Link (QR code) with additional parameter `connect_query` to identify the customer ([API documentation](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/IDENTITY_SERVICE_API.md#deep-link)). The Instant Enrollment presumes that customer has already passed the authentication process, resulting in a personalized Deep Link (QR code).
 
 
 [![Authenticator_Enrollment_-_Sequence_Diagram](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/images/enrollment-sequence-diagram-instant-enrollment.svg)](https://github.com/saltedge/sca-identity-service-example/blob/master/docs/images/enrollment-sequence-diagram-instant-enrollment.svg)
