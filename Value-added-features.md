@@ -1,5 +1,5 @@
 **In this section are covered additional flows of Salt Edge SCA solution:**  
-- [Instant enrollment](#instant-enrollment) - where customer instantly connects Service Provider in Salt Edge Authenticator app, if pre-authenticated;.
+- [Instant enrollment](#instant-enrollment) - where customer instantly connects Service Provider in Salt Edge Authenticator app, if pre-authenticated;
 
 **IMPORTANT: For explanation purposes, in Sequence diagrams are used terms "Identity Service", "Authentication Service" and "Core banking". In your environment there already are these components, which may differ in naming. The "Identity Service Example" covered in current project acts accordingly, in order to provide a general overview of the enrollment and strong authentication flows from the perspective of Service Provider. The Identity Service Example contains the functions that are an add-on to the already existing functions of Identity Service within your environment, that by definition is required to process and store customer identities, roles, credentials, etc.**
 ___
