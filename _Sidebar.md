@@ -7,6 +7,7 @@
 
 #### [Value Added Features](https://github.com/saltedge/sca-identity-service-example/wiki/Value-added-features)
   - [Instant Enrollment Process](https://github.com/saltedge/sca-identity-service-example/wiki/Value-added-features#instant-enrollment)
+  - [Instant Action Process](https://github.com/saltedge/sca-identity-service-example/wiki/Value-added-features#instant-action)
 
 #### [Main Components](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components)
   - [Salt Edge Authenticator app](https://github.com/saltedge/sca-identity-service-example/wiki/Main-Components#salt-edge-authenticator-app)
