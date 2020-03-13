@@ -47,6 +47,8 @@ Once Customer is on the Web application login page, he is proposed to login eith
 **Click on IMAGE to enlarge the Sequence Diagram.**
 
 
+
+
 **2. Instant payment authorization**  
 
 In this use-case is described the flow of the initiated in Merchant/TPP application payment authorization by the means of Salt Edge Authenticator. The flow presumes that the Customer is redirected from the application where payment is initiated to the Service Provider page in order to authenticate himself, choose account to pay from, and authorize the action using Strong Customer Authentication.  
